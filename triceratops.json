@@ -1,0 +1,27 @@
+{
+  "id": "triceratops",
+  "copy": "chasmosaurus",
+  "ai": "chasmosaurus",
+  "file": "tricera",
+  "name": "Triceratops",
+  "card": {
+    "length": {"en": "13-23 ft (4-7 m)", "de": "13–23 Fuß (4–7 m)", "fr": "13–23 pi (4–7 m)", "es": "13–23 pies (4–7 m)"},
+    "weight": {"en": "up to 5.9 tons", "de": "bis zu 5,9 Tonnen", "fr": "jusqu’à 5,9 tonnes", "es": "hasta 5,9 toneladas"},
+    "diet": {"en": "plants", "de": "pflanzen",
+             "fr": "plantes", "es": "plantas"},
+    "danger": {
+      "en": "Dangerous if wounded.",
+      "de": "Gefährlich, wenn verletzt.",
+      "fr": "Dangereux s’il est blessé.",
+      "es": "Peligroso si está herido."
+    }
+  },
+  "price": 375,
+  "score": 20,
+  "sight": 0.6,
+  "smell": 0.4,
+  "hearing": 0.5,
+  "icon": "tricera_icon.tga",
+  "iconLocked": "tricera_icon_locked.tga",
+  "calls": ["tricera_call_a", "tricera_call_b", "tricera_call_c"]
+}

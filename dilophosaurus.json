@@ -1,0 +1,30 @@
+{
+  "id": "dilophosaurus_huntable",
+  "copy": "dilophosaurus",
+  "ai": "dilophosaurus",
+  "name": "Dilophosaurus",
+  "card": {
+    "length": {"en": "20-23 ft (6-7 m)", "de": "20–23 Fuß (6–7 m)", "fr": "20–23 pi (6–7 m)", "es": "20–23 pies (6–7 m)"},
+    "weight": {"en": "up to 2 tons", "de": "bis zu 2 Tonnen", "fr": "jusqu’à 2 tonnes", "es": "hasta 2 toneladas"},
+    "diet": {"en": "raw meat", "de": "rohes Fleisch",
+             "fr": "viande crue", "es": "carne cruda"},
+    "danger": {
+      "en": "Extremely dangerous!",
+      "de": "Extrem gefährlich!",
+      "fr": "Extrêmement dangereux !",
+      "es": "Extremadamente peligroso!"
+    }
+  },
+  "price": 150,
+  "score": 26,
+  "mass": 0.686,
+  "sight": 0.5,
+  "smell": 0.7,
+  "hearing": 0.6,
+  "hunt": true,
+  "huntable": true,
+  "dangerous": true,
+  "icon": "dilophosaurus_huntable_icon.tga",
+  "iconLocked": "dilophosaurus_huntable_icon_locked.tga",
+  "calls": ["dilophosaurus_huntable_call_a", "dilophosaurus_huntable_call_b", "dilophosaurus_huntable_call_c"]
+}
