@@ -1,0 +1,8 @@
+{
+  "name": "Filled Roster",
+  "version": "1.0",
+  "author": "Combine",
+  "description": "Adds the beloved Triceratops from Carnivores 1, as well as the unused Dilophosaurus that was previously left to rot in the mobile port's files!",
+  "games": ["dinohunter"],
+  "api": 6
+}
